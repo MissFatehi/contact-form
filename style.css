@@ -1,0 +1,11 @@
+
+*{
+    box-sizing: border-box;
+}
+
+div,label{
+    margin-bottom: 30px;
+    border-radius: 7px;
+    
+}
+

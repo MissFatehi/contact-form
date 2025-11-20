@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body style=" background-color: rgb(229, 241, 241); ">
+    <div
+      class="main"
+      style="
+        width: 50%;
+        height: 80%;
+        background-color: rgb(255, 255, 255);
+        padding: 20px;
+      "
+    >
+      <h1>Contact Us</h1>
+      <div>
+        <form>
+        <div style="display: inline-block; width: 40%">
+          <label for="f_name">First Name *</label><br />
+          <input width="100%" id="f_name" type="text" />
+        </div>
+        <div style="display: inline-block; width: 40%">
+          <label for="l_name">last Name *</label><br />
+          <input width="100%" id="l_name" type="text" />
+        </div>
+      </div>
+      <div style="width: 100%">
+        <label for="email">Email Address *</label><br />
+        <input style="width: 100%" type="email" />
+      </div>
+      <div>
+        <label for="query">Query Type *</label><br />
+        <div
+          style="
+            display: inline-block;
+            width: 40%;
+            border: 1px solid rgb(135, 168, 135);
+          "
+        >
+          <input type="radio" name="query" value="General Enquiry" />
+          <label>General Enquiry</label>
+        </div>
+        <div
+          style="
+            display: inline-block;
+            width: 40%;
+            border: 1px solid rgb(135, 168, 135);
+          "
+        >
+          <input type="radio" name="query" value="General Enquiry" />
+          <label>General Enquiry</label>
+        </div>
+      </div>
+      <div>
+        <label for="message">Message *</label><br />
+        <input style="width: 100%" type="text" />
+      </div>
+      <input type="checkbox" style="margin-bottom: 20px" />
+      <label>I consent to being contacted by the team. *</label><br />
+      <button type="submit">submit</button>
+      </form>
+    </div>
+  </body>
+</html>
